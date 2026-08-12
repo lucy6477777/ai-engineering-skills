@@ -1,0 +1,4 @@
+interface:
+  display_name: "Engineering Collaboration"
+  short_description: "Source-grounded engineering planning, delivery, and diagnosis."
+  default_prompt: "Use $engineering-collaboration to turn this engineering request into a source-grounded plan, implementation, validation, or explanation."

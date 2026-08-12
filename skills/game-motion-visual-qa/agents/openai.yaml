@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Motion Visual QA"
+  short_description: "Blind, evidence-based QA for game motion and feel"
+  default_prompt: "Use $game-motion-visual-qa to record and independently evaluate this game scene for motion, visual quality, and game feel."

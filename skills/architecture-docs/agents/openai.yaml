@@ -1,0 +1,4 @@
+interface:
+  display_name: "Architecture Docs"
+  short_description: "Code-grounded architecture docs for repositories and services."
+  default_prompt: "Use $architecture-docs to inspect this repository and create concise, code-grounded architecture documentation."
